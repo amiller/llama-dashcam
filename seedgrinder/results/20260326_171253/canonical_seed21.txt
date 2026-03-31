@@ -1,0 +1,24 @@
+```python
+def solve(nums):
+    """
+    Finds the length of the longest increasing subsequence in the given list of integers.
+    
+    :param nums: List[int] - A list of integers.
+    :return: int - The length of the longest increasing subsequence.
+    """
+    if not nums:
+        return 0
+    
+    # Initialize the dp array where dp[i] is the length of the longest increasing subsequence ending with nums[i]
+    dp = [1] * len(nums)
+    
+    # Dynamic Programming: Fill the dp array
+    for i in range(1, len(nums)):
+        for j in range(i):
+            if nums[i] > nums[j]:
+                dp[i] = max(dp[i], dp[j] + 1)
+    
+    # The length of the longest increasing subsequence is the max value in dp array
+    return max(dp)
+```
+This solution uses dynamic programming to determine the length of the longest increasing subsequence within a given list of integers.

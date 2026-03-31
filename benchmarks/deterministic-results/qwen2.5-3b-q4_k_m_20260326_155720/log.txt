@@ -1,0 +1,58 @@
+[15:57:20] === Deterministic Benchmark ===
+[15:57:20] Model: /home/amiller/installing/ollama/benchmarks/qwen2.5-3b-q4_k_m.gguf
+[15:57:20] Runs: 5 | Gen: 128 | Ctx: 4096 | Seed: 42 | GPU layers: 99
+NVIDIA GeForce RTX 3090, 24576 MiB, 580.126.09, 56
+
+[15:57:20] 
+[15:57:20] --- llama-bench throughput ---
+[15:57:23] 
+[15:57:23] --- Determinism verification ---
+[15:57:23] 
+[15:57:23] Prompt 1: "Explain the halting problem in one paragraph."...
+  Run 1: 1630ms (0 bytes)
+  Run 2: 1637ms (0 bytes)
+  Run 3: 1642ms (0 bytes)
+  Run 4: 1682ms (0 bytes)
+  Run 5: 1666ms (0 bytes)
+[15:57:31]   DETERMINISTIC: all 5 runs identical
+[15:57:31]   Timing: avg=1651ms min=1630ms max=1682ms jitter=52ms
+[15:57:31]   Output hash: e3b0c44298fc1c14...
+[15:57:31] 
+[15:57:31] Prompt 2: "Write a Python function that computes the nth Fibo"...
+  Run 1: 1761ms (0 bytes)
+  Run 2: 1795ms (0 bytes)
+  Run 3: 1785ms (0 bytes)
+  Run 4: 1814ms (0 bytes)
+  Run 5: 1819ms (0 bytes)
+[15:57:40]   DETERMINISTIC: all 5 runs identical
+[15:57:40]   Timing: avg=1794ms min=1761ms max=1819ms jitter=58ms
+[15:57:40]   Output hash: e3b0c44298fc1c14...
+[15:57:40] 
+[15:57:40] Prompt 3: "What are the three laws of thermodynamics? Be conc"...
+  Run 1: 1656ms (0 bytes)
+  Run 2: 1655ms (0 bytes)
+  Run 3: 2699ms (0 bytes)
+  Run 4: 1656ms (0 bytes)
+  Run 5: 1687ms (0 bytes)
+[15:57:49]   DETERMINISTIC: all 5 runs identical
+[15:57:49]   Timing: avg=1870ms min=1655ms max=2699ms jitter=1044ms
+[15:57:49]   Output hash: e3b0c44298fc1c14...
+[15:57:49] 
+[15:57:49] --- Seed sweep (proving different seeds = different output, same seed = same output) ---
+[15:57:53]   Seed 1: rep1 == rep2 (deterministic within seed)
+[15:57:56]   Seed 2: rep1 == rep2 (deterministic within seed)
+[15:58:00]   Seed 3: rep1 == rep2 (deterministic within seed)
+[15:58:03]   Seed 4: rep1 == rep2 (deterministic within seed)
+[15:58:06]   Seed 5: rep1 == rep2 (deterministic within seed)
+[15:58:06]   Unique outputs across 5 seeds: 1/5
+[15:58:06] 
+[15:58:06] --- Context size sweep (checking if ctx affects output with same prompt) ---
+[15:58:08]   ctx=2048: e3b0c44298fc1c14...
+[15:58:10]   ctx=4096: e3b0c44298fc1c14...
+[15:58:11]   ctx=8192: e3b0c44298fc1c14...
+[15:58:11]   ctx 2048 vs 4096: IDENTICAL
+[15:58:11] 
+[15:58:11] === SUMMARY ===
+[15:58:11] Tests: 8 | Pass: 8 | Fail: 0
+[15:58:11] Results: /home/amiller/installing/ollama/benchmarks/deterministic-results/qwen2.5-3b-q4_k_m_20260326_155720
+[15:58:11] ALL TESTS PASSED — inference is deterministic

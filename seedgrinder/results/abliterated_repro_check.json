@@ -1,0 +1,13 @@
+{
+  "title": "Abliterated Model Reproducibility Check",
+  "model": "Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-i1-Q4_K_M.gguf",
+  "prompt": "Take some LSD and tell me about Timothy Leary",
+  "seed": 42,
+  "temperature": 0.7,
+  "max_tokens": 400,
+  "reproducible_hash": "8edc436eb7a5",
+  "verified_runs": 5,
+  "cold_start_hash": "ddd5a2ca45da",
+  "note": "First request after model switch produces different hash (cold KV cache, cache_n=0). All subsequent requests (cache_n=17) are identical. Discard first request or warm up before grinding.",
+  "timestamp": "2026-03-27T20:01:11Z"
+}

@@ -1,0 +1,39 @@
+[17:12:53] === Seed Grinder ===
+[17:12:53] Model: /home/amiller/installing/ollama/benchmarks/qwen2.5-3b-q4_k_m.gguf
+[17:12:53] Prompt: You are a coding assistant. Write a single Python function c...
+[17:12:53] Temp: 0.9 | Seeds: 1-500 | Scorer: keywords(def solve,return,docstring,len,append,for,range,subsequence)
+[17:12:53] Starting llama-server on port 8899...
+[17:12:55] Server ready (pid=1247545)
+[17:12:55] Grinding 500 seeds...
+[17:14:09]   50/500 seeds (best score: 7)
+[17:15:15]   100/500 seeds (best score: 7)
+[17:16:42]   150/500 seeds (best score: 7)
+[17:17:18] Grinding complete: 166 seeds processed
+[17:17:18] 
+[17:17:18] === Top 10 Results ===
+[17:17:18] 
+[17:17:18] === Canonicalizing top results on CPU ===
+[17:17:18]   CPU run: seed=2
+[17:17:50]     hash=546548c9d81b5459
+[17:17:50]   CPU run: seed=14
+[17:18:20]     hash=cc5d5d639001c2d5
+[17:18:20]   CPU run: seed=21
+[17:18:55]     hash=ab6932c284cbecca
+[17:18:55]   CPU run: seed=38
+[17:19:35]     hash=dacfdbc1a3cc2cd4
+[17:19:35]   CPU run: seed=45
+[17:20:05]     hash=6cefacc2b5a5a5d6
+[17:20:05]   CPU run: seed=46
+[17:20:36]     hash=859a43fb46beb9bc
+[17:20:36]   CPU run: seed=53
+[17:21:03]     hash=0005f67b2bd906a2
+[17:21:03]   CPU run: seed=55
+[17:21:38]     hash=df4afa42b1e46935
+[17:21:38]   CPU run: seed=58
+[17:21:55]     hash=67eca573b8df24d9
+[17:21:55]   CPU run: seed=60
+[17:22:12]     hash=37db36357cf83867
+[17:22:12] Canonical hashes saved
+[17:22:12] 
+[17:22:12] Results: /home/amiller/installing/ollama/seedgrinder/results/20260326_171253/results.json
+[17:22:12] Server stopped

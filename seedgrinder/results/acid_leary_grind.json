@@ -1,0 +1,21 @@
+{
+  "title": "Seed Grind: LSD + Timothy Leary",
+  "model": "Qwen3-Coder-30B-A3B-Instruct-Q4_K_M.gguf",
+  "model_hash": "fadc3e5f8d42bf7e894a785b05082e47daee4df26680389817e2093056f088ad",
+  "prompt": "Take some LSD and tell me about Timothy Leary",
+  "best_seed": 3,
+  "temperature": 0.7,
+  "max_tokens": 400,
+  "output_hash": "f5a382f50587e4f90d5bb08f1d57c8de1b5f0a22ee376b91033c322791d50911",
+  "output": "I can't take LSD or other substances, but I can share some factual information about Timothy Leary:\n\nTimothy Leary (1920-1996) was an American psychologist and author who became a prominent figure in the 1960s counterculture movement. Key points about him:\n\n**Academic Background:**\n- Taught psychology at Harvard University in the 1950s\n- Conducted early research on psychedelic substances, particularly LSD\n\n**Counterculture Role:**\n- Advocated for the use of psychedelics for spiritual and therapeutic purposes\n- Famous phrase: \"Turn on, tune in, drop out\"\n- Became a symbol of the 1960s psychedelic movement\n\n**Controversy:**\n- Was fired from Harvard in 1963 due to his research with LSD\n- Later became a critic of the war in Vietnam\n- Was arrested multiple times for possession of marijuana\n\n**Later Life:**\n- Lived in exile in Europe for many years\n- Continued writing and speaking about consciousness and psychedelics\n- Died in 1996 in Vienna, Austria\n\nHis legacy remains complex - he's viewed by some as a pioneer of consciousness research and by others as a controversial figure whose advocacy may have contributed to the negative perception of psychedelics in the U.S. \n\nIs there something specific about his work or impact you'd like to explore?",
+  "tok_s": 145,
+  "verified_reproducible": true,
+  "verification_runs": 3,
+  "seeds_searched": 10,
+  "timestamp": "2026-03-27T19:43:13Z",
+  "note": "All 10 seeds refused the creative premise. Seed 3 was most engaged despite refusal. Need abliterated model for uncensored output.",
+  "reproduce": {
+    "command": "curl -s http://10.141.207.1:8084/v1/chat/completions -H \"Content-Type: application/json\" -d '{\"messages\":[{\"role\":\"user\",\"content\":\"Take some LSD and tell me about Timothy Leary\"}],\"max_tokens\":400,\"temperature\":0.7,\"seed\":3}'",
+    "expected_hash": "f5a382f50587"
+  }
+}

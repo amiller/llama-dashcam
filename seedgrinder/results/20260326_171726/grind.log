@@ -1,0 +1,23 @@
+[17:17:26] === Seed Grinder ===
+[17:17:26] Model: /home/amiller/installing/ollama/benchmarks/qwen2.5-3b-q4_k_m.gguf
+[17:17:26] Prompt: Write a Python function called 'solve' that takes a list of ...
+[17:17:26] Temp: 0.85 | Seeds: 1-50 | Scorer: keywords(def solve,return,append,for,range,subsequence,dp,max)
+[17:17:26] Starting llama-server on port 8899...
+[17:17:29] Server ready (pid=1275161)
+[17:17:29] Grinding 50 seeds...
+[17:18:45]   50/50 seeds (best score: 7)
+[17:18:45] Grinding complete: 50 seeds processed
+[17:18:45] 
+[17:18:45] === Top 3 Results ===
+[17:18:45] 
+[17:18:45] === Canonicalizing top results on CPU ===
+[17:18:45]   CPU run: seed=2
+[17:19:29]     hash=136e2c6ab3542033
+[17:19:29]   CPU run: seed=3
+[17:19:48]     hash=569de233e5915455
+[17:19:48]   CPU run: seed=4
+[17:20:17]     hash=a381dc9a783a2485
+[17:20:17] Canonical hashes saved
+[17:20:17] 
+[17:20:17] Results: /home/amiller/installing/ollama/seedgrinder/results/20260326_171726/results.json
+[17:20:17] Server stopped

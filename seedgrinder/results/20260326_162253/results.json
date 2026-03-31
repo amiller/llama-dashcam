@@ -1,0 +1,54 @@
+{
+  "model": "/home/amiller/installing/ollama/benchmarks/qwen2.5-3b-q4_k_m.gguf",
+  "prompt": "Write a haiku about entropy and chaos",
+  "temp": 0.9,
+  "max_tokens": 64,
+  "scorer": "keywords",
+  "scorer_args": "chaos,entropy,order,decay,dust,ash,dissolve,scatter",
+  "seed_range": [
+    1,
+    500
+  ],
+  "entries": [
+    {
+      "seed": 151,
+      "score": 5,
+      "output": ".\nDecay's breath stirs, chaos grows,\nEntropy whispers in the dust,\nOrder fades, wildness blooms.",
+      "gpu_hash": "49302fbb75fd3d9a9c7ca60c3a3b35496af85b3dbaa3a27b07cbedfa8b37fd3f",
+      "cpu_hash": "70bd3c133bd11f52069a6915a0eb172053bb859754a9799965214be9548697be",
+      "cpu_output": "Entropy sweeps in,\nChaos swells without end,\nOrder fades into void."
+    },
+    {
+      "seed": 329,
+      "score": 5,
+      "output": ".\nEntropy swirls, chaos reigns,\nOrder crumbles to dust's embrace,\nNew life from ashes blooms.",
+      "gpu_hash": "135c19c486c7b29ce2a6388883a4baf6c5dd169467160a378527b3f3e2859453",
+      "cpu_hash": "1c7a2d468810bae79d58785c4b38f3970e039da88bf326d32b415cd5450268a7",
+      "cpu_output": "Entropy grows wild,\nChaos swallows order's form,\nStones shift, stars align."
+    },
+    {
+      "seed": 377,
+      "score": 5,
+      "output": ".\nEntropy's whispers, chaos roars,\nOrder's dust, life's fleeting dance,\nStars fade, laws decay.",
+      "gpu_hash": "0bd7516a73c50c44774a092c2157bcc38c7cfbca36c2fe233090c4354c0494d3",
+      "cpu_hash": "3cc727fb1ef5b8dad76e23f40c1aefbaeb9610fe40834042578594eda96adab4",
+      "cpu_output": "Entropy's whisper,  \nChaos grows, order fades away,  \nHearts entwined in strife."
+    },
+    {
+      "seed": 475,
+      "score": 5,
+      "output": ".\nDust motes in sunlight,\nChaos whispers, entropy grows,\nOrder fades like ash.",
+      "gpu_hash": "b2dac11b8f895bd5f57971b4b129c8cbf2675935ede22d0d3b9e4b6f54564332",
+      "cpu_hash": "ca11a944a9f75418fd01268b592fb50d80fa8b2c046ad80de5747b2274f4faf8",
+      "cpu_output": "Entropy spreads, chaos,\nWhispers of old, unbound,\nOrder fades to dust."
+    },
+    {
+      "seed": 7,
+      "score": 4,
+      "output": ".\nEntropy roars, chaos reigns,\nOrder fades, chaos creeps in,\nNature's dance of decay.",
+      "gpu_hash": "b798ed6487bfff4c2689e3e2211d94209f954c390ef6be25e56b0734344bdcb1",
+      "cpu_hash": "228d4a5d6bbbce4f7d96cad4926f14b464df764a1bf1bc1012a872ea86655a43",
+      "cpu_output": "Entropy creeps,\nChaos whispers in the dark,\nOrder fades to void."
+    }
+  ]
+}

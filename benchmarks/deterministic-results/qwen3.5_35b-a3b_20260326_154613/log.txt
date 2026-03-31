@@ -1,0 +1,7 @@
+[15:46:13] === Deterministic Benchmark ===
+[15:46:13] Model: /media/amiller/fractal-nvme2/ollama-models/blobs/sha256-900dde62fb7ebe8a5a25e35d5b7633f403f226a310965fed51d50f5238ba145a
+[15:46:13] Runs: 3 | Gen: 64 | Ctx: 2048 | Seed: 42 | GPU layers: 99
+NVIDIA GeForce RTX 3090, 24576 MiB, 580.126.09, 59
+
+[15:46:13] 
+[15:46:13] --- llama-bench throughput ---

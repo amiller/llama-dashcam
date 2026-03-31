@@ -1,0 +1,13 @@
+[17:45:18] === Seed Grinder ===
+[17:45:18] Model: /home/amiller/installing/ollama/benchmarks/Qwen3-Coder-30B-A3B-Instruct-Q4_K_M.gguf
+[17:45:18] Prompt: Write a clever Python one-liner that checks if a number is a...
+[17:45:18] Temp: 0.85 | Seeds: 1-30 | Scorer: keywords(lambda,reverse,str,==,def,palindrome,return,True)
+[17:45:18] Starting llama-server on port 8899...
+[17:45:25] Server ready (pid=1416407)
+[17:45:25] Grinding 30 seeds...
+[17:45:47] Grinding complete: 30 seeds processed
+[17:45:47] 
+[17:45:47] === Top 5 Results ===
+[17:45:47] 
+[17:45:47] Results: /home/amiller/installing/ollama/seedgrinder/results/20260326_174518/results.json
+[17:45:47] Server stopped

@@ -1,0 +1,11 @@
+To compute the nth Fibonacci number using matrix exponentiation, we can leverage the properties of matrix multiplication and exponentiation. The key idea is to represent the Fibonacci sequence in matrix form and then use exponentiation by squaring to efficiently compute the nth Fibonacci number.
+Here's a Python function that implements this approach:
+```python
+def matrix_multiply(A, B):
+    """Multiply two matrices."""
+    return [
+        [sum(a * b for a, b in zip(A_row, B_col)) for B_col in zip(*B)]
+        for A_row in A
+    ]
+def matrix_power(matrix, n):
+    """Compute the power of

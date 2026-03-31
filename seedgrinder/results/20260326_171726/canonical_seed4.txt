@@ -1,0 +1,16 @@
+def solve(nums):
+    if not nums:
+        return []
+    
+    n = len(nums)
+    dp = [(nums[i], i) for i in range(n)]
+    dp.sort(key=lambda x: x[0])
+    
+    tails = [dp[0][1]]
+    for i in range(1, n):
+        if nums[dp[i][1]] > nums[tails[-1]]:
+            tails.append(dp[i][1])
+        elif nums[dp[i][1]] == nums[tails[-1]]:
+            tails.append(dp[i][1])
+    
+    return [nums[i] for i in tails]

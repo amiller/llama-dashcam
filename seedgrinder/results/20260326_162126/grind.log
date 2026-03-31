@@ -1,0 +1,14 @@
+[16:21:26] === Seed Grinder ===
+[16:21:26] Model: /home/amiller/installing/ollama/benchmarks/qwen2.5-3b-q4_k_m.gguf
+[16:21:26] Prompt: Write a haiku about entropy and chaos...
+[16:21:26] Temp: 0.8 | Seeds: 1-50 | Scorer: keywords(chaos,entropy,order,decay,dust,ash)
+[16:21:26] Starting llama-server on port 8899...
+[16:21:28] Server ready (pid=1015900)
+[16:21:28] Grinding 50 seeds...
+[16:21:41]   50/50 seeds (best score: 4)
+[16:21:41] Grinding complete: 50 seeds processed
+[16:21:41] 
+[16:21:41] === Top 5 Results ===
+[16:21:41] 
+[16:21:41] Results: /home/amiller/installing/ollama/seedgrinder/results/20260326_162126/results.json
+[16:21:41] Server stopped

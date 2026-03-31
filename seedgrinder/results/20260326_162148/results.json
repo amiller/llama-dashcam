@@ -1,0 +1,38 @@
+{
+  "model": "/home/amiller/installing/ollama/benchmarks/qwen2.5-3b-q4_k_m.gguf",
+  "prompt": "Write a haiku about entropy and chaos",
+  "temp": 0.8,
+  "max_tokens": 64,
+  "scorer": "keywords",
+  "scorer_args": "chaos,entropy,order,decay,dust,ash",
+  "seed_range": [
+    1,
+    100
+  ],
+  "entries": [
+    {
+      "seed": 14,
+      "score": 4,
+      "output": " in the universe.\nEntropy's whisper, chaos reigns,\nStars fade, planets spin apart,\nOrder's dance ends in dust.",
+      "gpu_hash": "878f0605239ab02f0a67a9e185991a72a9ef11590954b5d1e585bb3360af3a00",
+      "cpu_hash": "ec4fd76f4329e3067f20145e234258974c5a4201759a57b629af61d11be1af4a",
+      "cpu_output": "Chaos whispers low,\nEntropy creeps, order fades,\nWhirlpool of chaos."
+    },
+    {
+      "seed": 18,
+      "score": 4,
+      "output": ".\nEntropy's tide, chaos brews,\nOrder fades into disarray,\nNature's dance of decay.",
+      "gpu_hash": "08bdcf0130798c6e39f7ae19acc3b51f9f12a66db0ed347d96d19acf862a6e38",
+      "cpu_hash": "61c1a84e10fa32eea4118a2e1edd52c2737bc76f65f99a8d177b604f96684b3e",
+      "cpu_output": "Entropy whispers,\nChaos laughs, order fades away,\nWhirlwinds of change."
+    },
+    {
+      "seed": 43,
+      "score": 4,
+      "output": ". Spinning chaos grows,\nEntropy's whispers stir,\nOrder fades to dust.",
+      "gpu_hash": "2e7f41a047fd37d88690f7f15c4a9a2e399878302fc34527f168de4bbffe6d79",
+      "cpu_hash": "ba9206d5bc2abde086fabea59b63dba80ec710fc6c8b9479c1f3c7befe15927c",
+      "cpu_output": "Entropy swirls, chaos\nWhispers in the rustling leaves\nOrder fades, new form birth"
+    }
+  ]
+}
