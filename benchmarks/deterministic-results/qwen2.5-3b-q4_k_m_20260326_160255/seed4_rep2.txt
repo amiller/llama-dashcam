@@ -1,1 +1,0 @@
-The halting problem, posed by Alan Turing, is a fundamental question in computer science regarding the predictability of program execution. It asks whether, given any arbitrary program and input, it is possible to determine whether the program will eventually halt or continue to run indefinitely. Turing proved that there is no general algorithm that can solve

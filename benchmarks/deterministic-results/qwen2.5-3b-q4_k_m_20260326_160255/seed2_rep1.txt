@@ -1,1 +1,0 @@
-The halting problem is a decision problem in computability theory that asks whether, given any arbitrary computer program and input, the program will run indefinitely or eventually halt. Alan Turing proved that it is impossible to create a general algorithm that can determine, for all possible program-input pairs, whether the program will halt or continue to

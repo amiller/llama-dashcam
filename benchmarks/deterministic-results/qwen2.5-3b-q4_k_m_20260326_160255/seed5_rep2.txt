@@ -1,1 +1,0 @@
-The halting problem is a decision problem in computer science where, given a description of an arbitrary program and its input, determining whether the program will finish running (halt) or continue to run indefinitely is impossible for all but the simplest cases. This problem is undecidable because there can always be a case where a program

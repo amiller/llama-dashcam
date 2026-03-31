@@ -1,4 +1,6 @@
+llama.cpp/
+models/
+*.gguf
 __pycache__/
 *.pyc
 result
-llama.cpp/

@@ -1,4 +1,0 @@
-The three laws of thermodynamics are:
-1. The first law (Conservation of Energy): Energy cannot be created or destroyed, only converted from one form to another.
-2. The second law (Entropy): Processes in nature are irreversible, and the total entropy of an isolated system can never decrease over time.
-3.
